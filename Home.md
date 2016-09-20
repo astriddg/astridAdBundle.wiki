@@ -68,9 +68,9 @@ POST your-website-name/web/app_dev.php/api/add
 }
 ```
 
-If you want to add a picture, use the following method and URL, then upload a file that's under 8MB and is JPG, JPEG, or PNG:
+If you want to add a picture, use the following method and URL, then upload a file that's under 8MB and is JPG, JPEG, or PNG. Make sure to specify which advert you are adding the picture to, using advert slug or ID number.
 ```
-POST your-website-name/web/app_dev.php/api/addphoto
+POST your-website-name/web/app_dev.php/api/addphoto?advert=42
 ```
 
 ### Editing an advert
